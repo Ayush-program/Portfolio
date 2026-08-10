@@ -1,0 +1,305 @@
+import { ProfileData, ExperienceItem, ProjectItem, ServiceItem, EducationItem } from '../types/portfolio';
+
+export const PROFILE_DATA: ProfileData = {
+  name: "Ayush",
+  fullName: "Ayush Gaudani",
+  title: "AI/ML Engineer",
+  secondaryTitle: "Applied AI & LLM Engineer | AI Agents | RAG | Deep Learning | Automation",
+  bio: "AI/ML Engineer building production LLM and automation systems — including a RAG-based tender consultancy chatbot and an LLM-powered eligibility checker deployed at Tender Solution LLP.",
+  about: "AI/ML Engineer building production LLM and automation systems — including a RAG-based tender consultancy chatbot and an LLM-powered eligibility checker deployed at Tender Solution LLP. Strong hands-on background in Python, LangChain/LangGraph, RAG pipelines, and deep learning for OCR and computer vision. Currently pursuing an MCA with focus on scalable, real-world intelligent systems.",
+  location: "Ahmedabad, India",
+  email: "gaudaniayush019@gmail.com",
+  phone: "+91 9510451829",
+  github: "https://github.com/Ayush-program",
+  linkedin: "https://linkedin.com/in/ayush-ai-engineer",
+  resumeUrl: "/Ayush_Resume.pdf"
+};
+
+export const EDUCATION_DATA: EducationItem[] = [
+  {
+    degree: "Master of Computer Application (MCA)",
+    institution: "Jain University",
+    location: "Bangalore",
+    period: "2025 – 2027"
+  },
+  {
+    degree: "Data Science and AI/ML Engineer Certification",
+    institution: "DataMites Institute",
+    location: "Ahmedabad",
+    period: "2025"
+  },
+  {
+    degree: "Bachelor of Computer Application (BCA)",
+    institution: "Shree Swaminarayan College of Computer Science",
+    location: "Bhavnagar",
+    period: "2022 – 2025"
+  }
+];
+
+export const SKILL_CATEGORIES = [
+  {
+    id: "llm_genai",
+    categoryTitle: "LLM & Generative AI",
+    skills: ["LangChain", "LangGraph", "LangSmith", "RAG", "OpenAI integration", "Prompt Engineering", "LLM", "Ollama", "Gemini"]
+  },
+  {
+    id: "languages_frameworks",
+    categoryTitle: "Languages & Frameworks",
+    skills: ["Python", "FastAPI", "SQL", "PostgreSQL", "REST API", "Async APIs"]
+  },
+  {
+    id: "ml_deeplearning",
+    categoryTitle: "ML & Deep Learning",
+    skills: ["TensorFlow", "PyTorch", "Scikit-learn", "NLP", "Predictive Modeling", "CNN", "Computer Vision", "OCR", "OpenCV"]
+  },
+  {
+    id: "data_tools",
+    categoryTitle: "Data & Infrastructure",
+    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Data Pipelines", "Cleaning & Preprocessing", "MySQL", "ChromaDB", "FAISS", "Git", "GitHub", "Docker", "Selenium"]
+  },
+  {
+    id: "soft_other",
+    categoryTitle: "Engineering Competencies",
+    skills: ["Automation", "Data Visualization", "Team Collaboration", "Problem-Solving", "System Design"]
+  }
+];
+
+export const PROJECTS_DATA: ProjectItem[] = [
+  {
+    id: "tender-eligibility-checker",
+    title: "AI Tender Eligibility Checker",
+    slug: "tender-eligibility-checker",
+    description: "Built an AI-powered eligibility checker using LLMs and FastAPI to analyze tender documents, extract key criteria, and provide accurate, automated decision support.",
+    problem: "Bidding enterprises lose hundreds of engineer-hours reviewing complex tender solicitation PDFs to determine if they qualify across technical experience, financial turnover, and certification requirements.",
+    solution: "An automated document intelligence pipeline that ingests tender PDFs, extracts structured technical & financial clauses, compares them against company profiles using LLMs & vector search, and delivers evidence-backed decision reports.",
+    technologies: ["Python", "FastAPI", "LLM", "RAG", "PDF Processing", "Embeddings", "Vector Database", "SQL"],
+    architecture: "Tender PDF → Document Extraction → Requirement Extraction → Embeddings / Retrieval → LLM Analysis → Eligibility Decision → Evidence / Explanation",
+    features: [
+      "Automated Tender PDF processing & text chunking",
+      "Clause-level technical & financial requirement extraction",
+      "Deterministic capability matching against company repository",
+      "Evidence-backed decision reports with verbatim source page citations",
+      "FastAPI REST API integration for external platform sync"
+    ],
+    challenges: [
+      "Handling scanned, multi-column, and non-standard PDF formats from municipal portals",
+      "Preventing LLM hallucinations during strict financial qualification checks"
+    ],
+    results: [
+      "90% reduction in tender qualification review time (from 6 hours to under 30 minutes)",
+      "High accuracy in evidence retrieval with exact page number references"
+    ],
+    category: "GenAI / RAG",
+    featured: true,
+    githubUrl: "https://github.com/Ayush-program/Check-Eligibility-UsingLLM",
+    demoUrl: "https://github.com/Ayush-program/Check-Eligibility-UsingLLM"
+  },
+  {
+    id: "tender-chat-chatbot",
+    title: "Tender Chat (RAG Chatbot)",
+    slug: "tender-chat-chatbot",
+    description: "Built a FastAPI chatbot using Groq and LangChain to answer tender consultancy queries and capture customer leads with SQLite lead storage and admin dashboard.",
+    problem: "Prospective clients seeking tender consultancy require rapid automated Q&A while businesses need structured lead capture and analytics.",
+    solution: "Developed a high-speed RAG chatbot utilizing Groq LLM inference, LangChain, SQLite-based lead tracking, chat logging, and an administrative usage dashboard.",
+    technologies: ["Python", "FastAPI", "LangChain", "Groq", "RAG", "SQLite", "ChromaDB"],
+    architecture: "User Query → LangChain RAG → Groq LLM → Answer + SQLite Lead Logging → Admin Dashboard",
+    features: [
+      "Fast response generation via Groq LLM & LangChain RAG",
+      "Automated customer lead capture & validation",
+      "SQLite-based lead storage & chat history logging",
+      "Admin dashboard for lead tracking and usage analytics"
+    ],
+    challenges: [
+      "Optimizing prompt guardrails for customer lead capture during live user sessions"
+    ],
+    results: [
+      "Instant query resolution for tender consultancy leads",
+      "Structured SQLite lead tracking with zero missed submissions"
+    ],
+    category: "GenAI / RAG",
+    featured: true,
+    githubUrl: "https://github.com/Ayush-program/Tender_chat",
+    demoUrl: "https://github.com/Ayush-program/Tender_chat"
+  },
+  {
+    id: "meeting-assistant-meeto",
+    title: "Meeting Assistant (Meeto)",
+    slug: "meeting-assistant-meeto",
+    description: "Built an AI video assistant that transcribes YouTube/local videos and generates meeting summaries, action items, key decisions, and RAG-based transcript chat.",
+    problem: "Long meeting recordings and video content lack rapid searchability, automated summary extraction, and multi-lingual translation.",
+    solution: "Built an end-to-end intelligence system integrating Whisper & Sarvam AI for transcription, ChromaDB & LangChain for RAG transcript search, and Mistral AI for summary & action item generation.",
+    technologies: ["Python", "LangChain", "Mistral AI", "ChromaDB", "Whisper", "Sarvam AI", "RAG"],
+    architecture: "Video / Audio Input → Whisper / Sarvam AI Transcription → Chunking & Embeddings → ChromaDB → Mistral AI RAG Chat & Summarization",
+    features: [
+      "Automated transcription of YouTube videos & local audio files",
+      "Multilingual transcription support using Sarvam AI & Whisper",
+      "Automated extraction of meeting summaries, action items, key decisions, & open questions",
+      "RAG-based transcript Q&A chat using LangChain & ChromaDB"
+    ],
+    challenges: [
+      "Handling audio noise and multi-speaker overlapping speech in video recordings"
+    ],
+    results: [
+      "High transcription accuracy across English and regional Indian languages",
+      "Instant action item breakdown from long meeting recordings"
+    ],
+    category: "GenAI / RAG",
+    featured: true,
+    githubUrl: "https://github.com/Ayush-program/Meeto",
+    demoUrl: "https://github.com/Ayush-program/Meeto"
+  },
+  {
+    id: "captcha-ocr-tender-downloader",
+    title: "CAPTCHA Recognition & Automatic Downloading System",
+    slug: "captcha-ocr-tender-downloader",
+    description: "Built a CAPTCHA recognition system integrated with an automated downloading pipeline using OCR and deep learning, enabling seamless data extraction from secured web portals.",
+    problem: "Government e-procurement portals enforce image CAPTCHA challenges on every download request, blocking standard scrapers.",
+    solution: "Integrated Selenium headless web automation with a custom-trained Convolutional Neural Network (CNN) OCR model to solve CAPTCHAs on the fly, fetch tender archives, and log metadata.",
+    technologies: ["Python", "Selenium", "OCR", "CNN", "Deep Learning", "OpenCV", "MySQL"],
+    architecture: "Tender Portal → Selenium → CAPTCHA → OCR Model → Verification → Download → Metadata Logging",
+    features: [
+      "Automated portal navigation & dynamic form submission",
+      "Custom deep learning CNN CAPTCHA solver",
+      "Automated file retrieval, validation, and Tender ID naming",
+      "MySQL transactional metadata logging"
+    ],
+    challenges: [
+      "Handling distorted characters and background noise in portal CAPTCHAs"
+    ],
+    results: [
+      "Automated bulk tender document downloads without manual effort",
+      ">94% single-attempt CAPTCHA recognition accuracy"
+    ],
+    category: "Computer Vision & Automation",
+    featured: true,
+    githubUrl: "https://github.com/Ayush-program",
+    demoUrl: "https://github.com/Ayush-program"
+  },
+  {
+    id: "earthquake-prediction",
+    title: "Earthquake Risk & Severity Prediction",
+    slug: "earthquake-prediction",
+    description: "Built and evaluated ML models across seismic data for earthquake magnitude and risk tier classification using Python, Pandas, and Scikit-learn.",
+    problem: "Analyzing seismic patterns requires feature engineering to score regional risk levels.",
+    solution: "Trained classification and regression models in Scikit-learn to analyze seismic features.",
+    technologies: ["Python", "Scikit-learn", "Pandas", "Matplotlib", "Seaborn"],
+    architecture: "Seismic Data → Feature Engineering → Model Benchmark → Risk Mapping",
+    features: ["Supervised ML modeling", "Seismic feature evaluation", "Model evaluation metrics"],
+    category: "Machine Learning",
+    featured: false,
+    githubUrl: "https://github.com/Ayush-program"
+  },
+  {
+    id: "heart-disease-prediction",
+    title: "Heart Disease Risk Classification",
+    slug: "heart-disease-prediction",
+    description: "Supervised classification model for predicting cardiovascular disease risk based on clinical indicators.",
+    problem: "Clinical datasets require data preprocessing and feature scaling to improve model accuracy.",
+    solution: "Built supervised classification models using Python, Pandas, and Scikit-learn to evaluate heart disease risk factors.",
+    technologies: ["Python", "Scikit-learn", "Pandas", "Seaborn"],
+    architecture: "Clinical Data → Preprocessing & Feature Scaling → Classification Fit → Risk Score",
+    features: ["Supervised classification modeling", "Feature scaling", "ROC-AUC evaluation"],
+    category: "Machine Learning",
+    featured: false,
+    githubUrl: "https://github.com/Ayush-program"
+  },
+  {
+    id: "salary-prediction",
+    title: "Predictive Salary Analytics Model",
+    slug: "salary-prediction",
+    description: "Machine learning regression model estimating compensation benchmarks based on technical skill features and experience.",
+    problem: "Estimating salary metrics requires non-linear regression modeling over skill indicators.",
+    solution: "Trained regression algorithms in Scikit-learn with feature preprocessing to deliver salary predictions.",
+    technologies: ["Python", "Scikit-learn", "Pandas", "NumPy"],
+    architecture: "Tabular Data → Encoding & Preprocessing → Supervised Regression → Benchmark Prediction",
+    features: ["Supervised regression fit", "Feature correlation evaluation", "Salary prediction module"],
+    category: "Machine Learning",
+    featured: false,
+    githubUrl: "https://github.com/Ayush-program"
+  }
+];
+
+export const EXPERIENCE_DATA: ExperienceItem[] = [
+  {
+    role: "AI/ML Engineer",
+    company: "Tender Solution LLP",
+    location: "Ahmedabad",
+    period: "02/2026 – Present",
+    description: "Building production LLM and automation systems including tender document eligibility checkers, CAPTCHA OCR models, and RAG pipelines.",
+    responsibilities: [
+      "Built an automated tender downloading system that streamlined data collection and reduced manual effort.",
+      "Built a CAPTCHA OCR model using Python and deep learning to enable automated access to secured portals.",
+      "Designed an LLM-based eligibility-checking system for accurate tender requirement analysis and decision support.",
+      "Applied data extraction, NLP, and ML techniques to improve workflow efficiency and scalability across the tender-processing pipeline."
+    ]
+  },
+  {
+    role: "ML Engineer Intern",
+    company: "Rubix-AI Company",
+    location: "Bangalore (Remote)",
+    period: "10/2025 – 01/2026",
+    description: "Built and evaluated predictive machine learning models across classification and regression domains using Python, Pandas, and Scikit-learn.",
+    responsibilities: [
+      "Built and evaluated ML models across three domains — earthquake prediction, salary prediction, and heart-disease classification — using Python, Pandas, and Scikit-learn.",
+      "Performed data preprocessing, feature engineering, and model evaluation to improve accuracy and performance across datasets.",
+      "Implemented predictive analytics solutions using supervised learning to solve real-world classification and regression problems."
+    ]
+  }
+];
+
+export const SERVICES_DATA: ServiceItem[] = [
+  {
+    id: "ai-agents",
+    title: "AI Agents & LangGraph",
+    icon: "Bot",
+    description: "Autonomous agentic workflows using LangChain, LangGraph, and LangSmith that reason, call tools, and execute multi-step business actions."
+  },
+  {
+    id: "rag-applications",
+    title: "RAG Applications",
+    icon: "Database",
+    description: "Production Retrieval-Augmented Generation systems using ChromaDB, FAISS, Mistral AI, OpenAI, and Groq over private documents."
+  },
+  {
+    id: "ai-automation",
+    title: "AI & Portal Automation",
+    icon: "Zap",
+    description: "Automated tender downloaders, web scrapers, data extraction pipelines, and database sync workflows."
+  },
+  {
+    id: "computer-vision",
+    title: "Computer Vision & OCR",
+    icon: "Eye",
+    description: "Deep learning CAPTCHA solvers, custom CNN OCR models, OpenCV image processing, and document layout parsing."
+  },
+  {
+    id: "meeting-intelligence",
+    title: "Meeting & Video AI",
+    icon: "Mic",
+    description: "Audio/video transcription using Whisper & Sarvam AI, multilingual transcript chat, meeting summaries, and action-item extraction."
+  },
+  {
+    id: "predictive-ai",
+    title: "Predictive ML Modeling",
+    icon: "TrendingUp",
+    description: "Supervised classification, regression, bid price prediction, and tabular dataset preprocessing with Scikit-learn & TensorFlow."
+  }
+];
+
+export const WORKFLOW_STEPS = [
+  { step: "01", title: "Business Problem", desc: "Understand client requirements, operational bottlenecks, and domain objectives." },
+  { step: "02", title: "Requirement Analysis", desc: "Define technical scope, vector retrieval strategy, and evaluation metrics." },
+  { step: "03", title: "Data & PDF Processing", desc: "Build extraction, chunking, OCR, and embedding pipelines." },
+  { step: "04", title: "AI / ML Solution", desc: "Develop custom LLM prompts, agentic workflows, or ML models." },
+  { step: "05", title: "API Development", desc: "Package intelligent solutions into high-speed FastAPI REST endpoints." },
+  { step: "06", title: "Testing & Validation", desc: "Rigorous testing for latency, accuracy, edge cases, and hallucinations." },
+  { step: "07", title: "Deployment", desc: "Containerized deployment to Vercel (Frontend) and Render (Backend)." },
+  { step: "08", title: "Monitoring & Improvement", desc: "Continuous feedback loop and telemetry optimization." }
+];
+
+export const ACHIEVEMENTS_STATS = [
+  { label: "AI/ML Projects Built", value: "10+", suffix: "" },
+  { label: "Core AI Frameworks", value: "5+", suffix: " (LangChain, LangGraph, RAG, PyTorch, Scikit)" },
+  { label: "Automation Systems", value: "Multiple", suffix: " Production Pipelines" },
+  { label: "Backend REST APIs", value: "FastAPI", suffix: " High Performance" }
+];

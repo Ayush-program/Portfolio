@@ -1,0 +1,265 @@
+{
+  "profile": {
+    "name": "Ayush",
+    "fullName": "Ayush Gaudani",
+    "title": "Applied AI & LLM Engineer",
+    "secondaryTitle": "AI/ML Engineer | AI Agents | RAG | Automation | Computer Vision",
+    "bio": "AI/ML Engineer building production LLM and automation systems — including a RAG-based tender consultancy chatbot and an LLM-powered eligibility checker deployed at Tender Solution LLP.",
+    "about": "AI/ML Engineer building production LLM and automation systems — including a RAG-based tender consultancy chatbot and an LLM-powered eligibility checker deployed at Tender Solution LLP. Strong hands-on background in Python, LangChain/LangGraph, RAG pipelines, and deep learning for OCR and computer vision. Currently pursuing an MCA with focus on scalable, real-world intelligent systems.",
+    "location": "Ahmedabad, India",
+    "email": "gaudaniayush019@gmail.com",
+    "phone": "+91 9510451829",
+    "github": "https://github.com/Ayush-program",
+    "linkedin": "https://linkedin.com/in/ayush-ai-engineer",
+    "resumeUrl": "/Ayush_Resume.pdf"
+  },
+  "education": [
+    {
+      "degree": "Master of Computer Application (MCA)",
+      "institution": "Jain University",
+      "location": "Bangalore",
+      "period": "2025 – 2027"
+    },
+    {
+      "degree": "Data Science and AI/ML Engineer Certification",
+      "institution": "DataMites Institute",
+      "location": "Ahmedabad",
+      "period": "2025"
+    },
+    {
+      "degree": "Bachelor of Computer Application (BCA)",
+      "institution": "Shree Swaminarayan College of Computer Science",
+      "location": "Bhavnagar",
+      "period": "2022 – 2025"
+    }
+  ],
+  "skills": {
+    "languages_frameworks": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "llm_genai": [
+      "LangChain",
+      "LangGraph",
+      "LangSmith",
+      "RAG",
+      "OpenAI integration",
+      "Prompt Engineering",
+      "LLM",
+      "Ollama",
+      "Gemini"
+    ],
+    "ml_deeplearning": [
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "NLP",
+      "Predictive Modeling",
+      "CNN",
+      "Computer Vision",
+      "OCR"
+    ],
+    "data_tools": [
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Data Pipelines",
+      "Cleaning & Preprocessing",
+      "MySQL",
+      "ChromaDB",
+      "FAISS",
+      "Git",
+      "GitHub",
+      "Docker",
+      "Selenium"
+    ]
+  },
+  "experience": [
+    {
+      "role": "AI/ML Engineer",
+      "company": "Tender Solution LLP",
+      "location": "Ahmedabad",
+      "period": "02/2026 – Present",
+      "description": "Building production LLM and automation systems including tender document eligibility checkers, CAPTCHA OCR models, and RAG pipelines.",
+      "responsibilities": [
+        "Built an automated tender downloading system that streamlined data collection and reduced manual effort.",
+        "Built a CAPTCHA OCR model using Python and deep learning to enable automated access to secured portals.",
+        "Designed an LLM-based eligibility-checking system for accurate tender requirement analysis and decision support.",
+        "Applied data extraction, NLP, and ML techniques to improve workflow efficiency and scalability across the tender-processing pipeline."
+      ]
+    },
+    {
+      "role": "ML Engineer Intern",
+      "company": "Rubix-AI Company",
+      "location": "Bangalore (Remote)",
+      "period": "10/2025 – 01/2026",
+      "description": "Engineered and evaluated predictive machine learning models across classification and regression domains.",
+      "responsibilities": [
+        "Built and evaluated ML models across three domains — earthquake prediction, salary prediction, and heart-disease classification — using Python, Pandas, and Scikit-learn.",
+        "Performed data preprocessing, feature engineering, and model evaluation to improve accuracy and performance across datasets.",
+        "Implemented predictive analytics solutions using supervised learning to solve real-world classification and regression problems."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "tender-eligibility-checker",
+      "title": "AI Tender Eligibility Checker",
+      "slug": "tender-eligibility-checker",
+      "description": "Built an AI-powered eligibility checker using LLMs and FastAPI to analyze tender documents, extract key criteria, and provide accurate, automated decision support.",
+      "problem": "Manual verification of technical and financial eligibility criteria across 300+ page tender PDFs consumes hundreds of hours and is error-prone.",
+      "solution": "An automated AI pipeline combining document OCR extraction, vector retrieval, and LLM criteria matching to generate evidence-backed eligibility reports with exact citations.",
+      "technologies": ["Python", "FastAPI", "LLM", "RAG", "PDF Processing", "Embeddings", "Vector Database", "SQL"],
+      "architecture": "Tender PDF → Document Extraction → Requirement Extraction → Embeddings / Retrieval → LLM Analysis → Eligibility Decision → Evidence / Explanation",
+      "features": [
+        "Automated tender PDF parsing & key criteria extraction",
+        "Structured technical & financial eligibility decision support",
+        "Evidence-backed output with verbatim page citations",
+        "FastAPI REST API endpoints for integration"
+      ],
+      "category": "GenAI / RAG",
+      "featured": true,
+      "githubUrl": "https://github.com/Ayush-program/Check-Eligibility-UsingLLM"
+    },
+    {
+      "id": "tender-chat-chatbot",
+      "title": "Tender Chat (RAG Chatbot)",
+      "slug": "tender-chat-chatbot",
+      "description": "Built a FastAPI chatbot using Groq and LangChain to answer tender consultancy queries and capture customer leads with SQLite lead storage and admin dashboard.",
+      "problem": "Prospective clients seeking tender consultancy require rapid automated Q&A while businesses need structured lead capture and analytics.",
+      "solution": "Developed a high-speed RAG chatbot utilizing Groq LLM inference, LangChain, SQLite-based lead tracking, chat logging, and an administrative usage dashboard.",
+      "technologies": ["Python", "FastAPI", "LangChain", "Groq", "RAG", "SQLite", "ChromaDB"],
+      "architecture": "User Query → LangChain RAG → Groq LLM → Answer + SQLite Lead Logging → Admin Dashboard",
+      "features": [
+        "Fast response generation via Groq LLM & LangChain RAG",
+        "Automated customer lead capture & validation",
+        "SQLite-based lead storage & chat history logging",
+        "Admin dashboard for lead tracking and usage analytics"
+      ],
+      "category": "GenAI / RAG",
+      "featured": true,
+      "githubUrl": "https://github.com/Ayush-program/Tender_chat"
+    },
+    {
+      "id": "meeting-assistant-meeto",
+      "title": "Meeting Assistant (Meeto)",
+      "slug": "meeting-assistant-meeto",
+      "description": "AI video assistant that transcribes YouTube/local videos and generates meeting summaries, action items, key decisions, and RAG-based transcript chat.",
+      "problem": "Long video recordings and meetings lack fast searchability and action-item extraction.",
+      "solution": "Integrated Whisper, Sarvam AI, and Mistral AI with LangChain & ChromaDB to automatically transcribe audio/video, extract meeting intelligence, and enable RAG chat over transcripts.",
+      "technologies": ["Python", "LangChain", "Mistral AI", "ChromaDB", "Whisper", "Sarvam AI", "RAG"],
+      "architecture": "Video / Audio Input → Whisper / Sarvam AI Transcription → Chunking & Embeddings → ChromaDB → Mistral AI RAG Chat & Summarization",
+      "features": [
+        "Automated transcription of YouTube videos & local audio files",
+        "Multilingual transcription support with Sarvam AI & Whisper",
+        "Automatic generation of meeting summaries, action items, & key decisions",
+        "RAG-based transcript chat using LangChain & ChromaDB"
+      ],
+      "category": "GenAI / RAG",
+      "featured": true,
+      "githubUrl": "https://github.com/Ayush-program/Meeto"
+    },
+    {
+      "id": "captcha-ocr-tender-downloader",
+      "title": "CAPTCHA Recognition & Automatic Downloading System",
+      "slug": "captcha-ocr-tender-downloader",
+      "description": "Built a CAPTCHA recognition system integrated with an automated downloading pipeline using OCR and deep learning, enabling seamless data extraction from secured web portals.",
+      "problem": "Government tender portals mandate image CAPTCHAs on every download, blocking traditional automated scrapers.",
+      "solution": "Created a deep learning CNN OCR model integrated with Selenium web automation to resolve portal CAPTCHAs in real-time, execute downloads, and organize metadata.",
+      "technologies": ["Python", "Selenium", "OCR", "CNN", "Deep Learning", "OpenCV", "MySQL"],
+      "architecture": "Tender Portal → Selenium → CAPTCHA Image → CNN OCR Model → Verification → Download → Metadata Logging",
+      "features": [
+        "Custom CNN deep learning CAPTCHA solver",
+        "Headless web browser portal navigation using Selenium",
+        "Automated tender document download & Tender ID naming",
+        "Database logging & file organization"
+      ],
+      "category": "Computer Vision & Automation",
+      "featured": true,
+      "githubUrl": "https://github.com/Ayush-program"
+    },
+    {
+      "id": "earthquake-prediction",
+      "title": "Earthquake Risk & Severity Prediction",
+      "slug": "earthquake-prediction",
+      "description": "Predictive machine learning model evaluating seismic datasets for earthquake magnitude and severity risk classification.",
+      "problem": "Analyzing seismic indicators requires feature extraction to categorize regional risk levels.",
+      "solution": "Built classification and regression models using Python, Pandas, and Scikit-learn to analyze seismic patterns.",
+      "technologies": ["Python", "Scikit-learn", "Pandas", "Matplotlib", "Seaborn"],
+      "architecture": "Seismic Data → Preprocessing → Model Evaluation → Risk Score",
+      "features": ["Supervised ML modeling", "Seismic feature evaluation", "Accuracy performance metrics"],
+      "category": "Machine Learning",
+      "featured": false,
+      "githubUrl": "https://github.com/Ayush-program"
+    },
+    {
+      "id": "heart-disease-prediction",
+      "title": "Heart Disease Risk Classification",
+      "slug": "heart-disease-prediction",
+      "description": "Supervised ML classification model predicting cardiovascular risk factors from structured health data.",
+      "problem": "Clinical datasets require feature engineering and class balancing for accurate risk prediction.",
+      "solution": "Implemented Scikit-learn classification algorithms with feature preprocessing to evaluate heart disease risk indicators.",
+      "technologies": ["Python", "Scikit-learn", "Pandas", "Seaborn"],
+      "architecture": "Clinical Data → Feature Engineering → Model Benchmark → Risk Category",
+      "features": ["Supervised classification", "Feature scaling & preprocessing", "Model evaluation metrics"],
+      "category": "Machine Learning",
+      "featured": false,
+      "githubUrl": "https://github.com/Ayush-program"
+    },
+    {
+      "id": "salary-prediction",
+      "title": "Predictive Salary Analytics Model",
+      "slug": "salary-prediction",
+      "description": "Machine learning regression model estimating compensation benchmarks based on technical skill features and experience.",
+      "problem": "Accurate compensation forecasting requires non-linear regression modeling over skill indicators.",
+      "solution": "Trained predictive regression models in Scikit-learn with feature preprocessing to estimate salary benchmarks.",
+      "technologies": ["Python", "Scikit-learn", "Pandas", "NumPy"],
+      "architecture": "Tabular Data → Feature Preprocessing → Supervised Regression → Benchmark Prediction",
+      "features": ["Supervised regression fit", "Feature correlation analysis", "Inference model"],
+      "category": "Machine Learning",
+      "featured": false,
+      "githubUrl": "https://github.com/Ayush-program"
+    }
+  ],
+  "services": [
+    {
+      "id": "ai-agents",
+      "title": "AI Agents & LangGraph",
+      "icon": "Bot",
+      "description": "Autonomous agentic workflows using LangChain, LangGraph, and LangSmith that reason, call tools, and execute business actions."
+    },
+    {
+      "id": "rag-applications",
+      "title": "RAG Applications",
+      "icon": "Database",
+      "description": "Production Retrieval-Augmented Generation systems using ChromaDB, FAISS, Mistral AI, OpenAI, and Groq over private documents."
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI & Portal Automation",
+      "icon": "Zap",
+      "description": "Automated tender downloaders, web scrapers, data extraction pipelines, and database sync workflows."
+    },
+    {
+      "id": "computer-vision",
+      "title": "Computer Vision & OCR",
+      "icon": "Eye",
+      "description": "Deep learning CAPTCHA solvers, custom CNN OCR models, OpenCV image processing, and document layout parsing."
+    },
+    {
+      "id": "meeting-intelligence",
+      "title": "Meeting & Video AI",
+      "icon": "Mic",
+      "description": "Audio/video transcription using Whisper & Sarvam AI, multilingual transcript chat, meeting summaries, and action-item extraction."
+    },
+    {
+      "id": "predictive-ai",
+      "title": "Predictive ML Modeling",
+      "icon": "TrendingUp",
+      "description": "Supervised classification, regression, bid price prediction, and tabular dataset preprocessing with Scikit-learn & TensorFlow."
+    }
+  ]
+}
