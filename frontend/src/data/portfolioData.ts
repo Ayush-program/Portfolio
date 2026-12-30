@@ -4,9 +4,9 @@ export const PROFILE_DATA: ProfileData = {
   name: "Ayush",
   fullName: "Ayush Gaudani",
   title: "AI/ML Engineer",
-  secondaryTitle: "Applied AI & LLM Engineer | AI Agents | RAG | Deep Learning | Automation",
-  bio: "AI/ML Engineer building production LLM and automation systems — including a RAG-based tender consultancy chatbot and an LLM-powered eligibility checker deployed at Tender Solution LLP.",
-  about: "AI/ML Engineer building production LLM and automation systems — including a RAG-based tender consultancy chatbot and an LLM-powered eligibility checker deployed at Tender Solution LLP. Strong hands-on background in Python, LangChain/LangGraph, RAG pipelines, and deep learning for OCR and computer vision. Currently pursuing an MCA with focus on scalable, real-world intelligent systems.",
+  secondaryTitle: "AI/ML Engineer | GenAI | LLM | RAG | Python",
+  bio: "AI/ML Engineer with hands-on experience building production-oriented AI applications across Generative AI, LLMs, RAG, Machine Learning, Deep Learning, NLP, OCR, and automation.",
+  about: "AI/ML Engineer with hands-on experience building production-oriented AI applications across Generative AI, LLMs, RAG, Machine Learning, Deep Learning, NLP, OCR, and automation. Experienced in Python, FastAPI, LangChain, LangGraph, Scikit-learn, TensorFlow, and PyTorch. Built real-world AI solutions for document intelligence, eligibility analysis, conversational AI, lead generation, CAPTCHA recognition, and automated data processing.",
   location: "Ahmedabad, India",
   email: "gaudaniayush019@gmail.com",
   phone: "+91 9510451829",
@@ -17,19 +17,19 @@ export const PROFILE_DATA: ProfileData = {
 
 export const EDUCATION_DATA: EducationItem[] = [
   {
-    degree: "Master of Computer Application (MCA)",
+    degree: "Master of Computer Applications (MCA)",
     institution: "Jain University",
     location: "Bangalore",
     period: "2025 – 2027"
   },
   {
-    degree: "Data Science and AI/ML Engineer Certification",
+    degree: "Data Science & AI/ML Engineer",
     institution: "DataMites Institute",
     location: "Ahmedabad",
     period: "2025"
   },
   {
-    degree: "Bachelor of Computer Application (BCA)",
+    degree: "Bachelor of Computer Applications (BCA)",
     institution: "Shree Swaminarayan College of Computer Science",
     location: "Bhavnagar",
     period: "2022 – 2025"
@@ -38,29 +38,29 @@ export const EDUCATION_DATA: EducationItem[] = [
 
 export const SKILL_CATEGORIES = [
   {
-    id: "llm_genai",
-    categoryTitle: "LLM & Generative AI",
-    skills: ["LangChain", "LangGraph", "LangSmith", "RAG", "OpenAI integration", "Prompt Engineering", "LLM", "Ollama", "Gemini"]
+    id: "languages_frameworks",
+    categoryTitle: "Programming & Backend",
+    skills: ["Python", "FastAPI", "REST APIs", "SQL", "Async APIs"]
   },
   {
-    id: "languages_frameworks",
-    categoryTitle: "Languages & Frameworks",
-    skills: ["Python", "FastAPI", "SQL", "PostgreSQL", "REST API", "Async APIs"]
+    id: "llm_genai",
+    categoryTitle: "LLM / GenAI",
+    skills: ["RAG", "LangChain", "LangGraph", "Prompt Engineering", "OpenAI Integration", "LangSmith", "LLM", "Ollama", "Gemini"]
   },
   {
     id: "ml_deeplearning",
-    categoryTitle: "ML & Deep Learning",
-    skills: ["TensorFlow", "PyTorch", "Scikit-learn", "NLP", "Predictive Modeling", "CNN", "Computer Vision", "OCR", "OpenCV"]
+    categoryTitle: "ML / Deep Learning",
+    skills: ["Scikit-learn", "TensorFlow", "PyTorch", "NLP", "Algorithms", "Predictive Modeling", "CNN", "Computer Vision", "OCR", "OpenCV"]
   },
   {
     id: "data_tools",
-    categoryTitle: "Data & Infrastructure",
-    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Data Pipelines", "Cleaning & Preprocessing", "MySQL", "ChromaDB", "FAISS", "Git", "GitHub", "Docker", "Selenium"]
+    categoryTitle: "Data / Database",
+    skills: ["Vector Databases", "MySQL", "PostgreSQL", "Data Cleaning", "Data Pipelines", "ChromaDB", "FAISS", "SQLite", "Pandas", "NumPy", "Matplotlib", "Seaborn"]
   },
   {
     id: "soft_other",
-    categoryTitle: "Engineering Competencies",
-    skills: ["Automation", "Data Visualization", "Team Collaboration", "Problem-Solving", "System Design"]
+    categoryTitle: "Automation & Tools",
+    skills: ["Git", "API Integration", "Workflow Automation", "LLM Models", "GitHub", "Docker", "Selenium"]
   }
 ];
 
@@ -152,25 +152,50 @@ export const PROJECTS_DATA: ProjectItem[] = [
     id: "captcha-ocr-tender-downloader",
     title: "CAPTCHA Recognition & Automatic Downloading System",
     slug: "captcha-ocr-tender-downloader",
-    description: "Built a CAPTCHA recognition system integrated with an automated downloading pipeline using OCR and deep learning, enabling seamless data extraction from secured web portals.",
+    description: "Developed and trained a CNN-based CAPTCHA recognition model using 10,000+ custom-labeled alphanumeric images, integrated with an automated downloading pipeline using OCR, deep learning, and Selenium.",
     problem: "Government e-procurement portals enforce image CAPTCHA challenges on every download request, blocking standard scrapers.",
-    solution: "Integrated Selenium headless web automation with a custom-trained Convolutional Neural Network (CNN) OCR model to solve CAPTCHAs on the fly, fetch tender archives, and log metadata.",
+    solution: "Combined image preprocessing, feature extraction, and a custom-trained Convolutional Neural Network (CNN) OCR model with Selenium web automation to recognize 6-character CAPTCHAs automatically, fetch tender archives, and log metadata.",
     technologies: ["Python", "Selenium", "OCR", "CNN", "Deep Learning", "OpenCV", "MySQL"],
-    architecture: "Tender Portal → Selenium → CAPTCHA → OCR Model → Verification → Download → Metadata Logging",
+    architecture: "Tender Portal → Selenium → CAPTCHA → Image Preprocessing → CNN OCR Model → Verification → Download → Metadata Logging",
     features: [
-      "Automated portal navigation & dynamic form submission",
-      "Custom deep learning CNN CAPTCHA solver",
-      "Automated file retrieval, validation, and Tender ID naming",
+      "CNN-based CAPTCHA recognition model trained on 10,000+ custom-labeled alphanumeric images",
+      "Image preprocessing, feature extraction, and deep learning for 6-character CAPTCHA recognition",
+      "Automated portal navigation, file retrieval, validation, and Tender ID naming",
       "MySQL transactional metadata logging"
     ],
     challenges: [
       "Handling distorted characters and background noise in portal CAPTCHAs"
     ],
     results: [
-      "Automated bulk tender document downloads without manual effort",
+      "Automated bulk tender document downloads with reduced manual intervention",
       ">94% single-attempt CAPTCHA recognition accuracy"
     ],
     category: "Computer Vision & Automation",
+    featured: true,
+    githubUrl: "https://github.com/Ayush-program",
+    demoUrl: "https://github.com/Ayush-program"
+  },
+  {
+    id: "ai-lead-generation-agent",
+    title: "AI Lead Generation Agent",
+    slug: "ai-lead-generation-agent",
+    description: "Developed an AI-powered lead generation agent to identify potential businesses based on city, product/service category, and business requirements with automated research and structured lead extraction.",
+    problem: "Manually discovering, researching, and qualifying potential business leads across cities and service categories is time-consuming and inconsistent.",
+    solution: "Designed an AI automation workflow for business discovery, data extraction, filtering, validation, and structured lead presentation collecting company name, contact details, category, and address.",
+    technologies: ["Python", "AI Agents", "LLM", "LangChain", "Workflow Automation", "Data Extraction", "API Integration"],
+    architecture: "Search Criteria (City / Category / Requirements) → AI Discovery Agent → Web Research & Extraction → Filtering & Validation → Structured Lead Output",
+    features: [
+      "Targeted business discovery by city, product/service category, and business requirements",
+      "Automated business research and extraction of company name, contact details, category, and address",
+      "End-to-end workflow for discovery, extraction, filtering, validation, and structured lead presentation"
+    ],
+    challenges: [
+      "Ensuring extracted business records remain accurate, deduplicated, and consistently structured"
+    ],
+    results: [
+      "Replaced repetitive manual lead prospecting with an automated AI discovery pipeline"
+    ],
+    category: "AI Agents & Automation",
     featured: true,
     githubUrl: "https://github.com/Ayush-program",
     demoUrl: "https://github.com/Ayush-program"
@@ -222,27 +247,14 @@ export const PROJECTS_DATA: ProjectItem[] = [
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
     role: "AI/ML Engineer",
-    company: "Tender Solution LLP",
+    company: "SparklySense pvt",
     location: "Ahmedabad",
-    period: "02/2026 – Present",
-    description: "Building production LLM and automation systems including tender document eligibility checkers, CAPTCHA OCR models, and RAG pipelines.",
+    period: "01/2026 – 12/2026",
+    description: "Building automated tender data-collection pipelines, deep learning CAPTCHA OCR solutions, and LLM-powered tender eligibility-checking systems.",
     responsibilities: [
-      "Built an automated tender downloading system that streamlined data collection and reduced manual effort.",
-      "Built a CAPTCHA OCR model using Python and deep learning to enable automated access to secured portals.",
-      "Designed an LLM-based eligibility-checking system for accurate tender requirement analysis and decision support.",
-      "Applied data extraction, NLP, and ML techniques to improve workflow efficiency and scalability across the tender-processing pipeline."
-    ]
-  },
-  {
-    role: "ML Engineer Intern",
-    company: "Rubix-AI Company",
-    location: "Bangalore (Remote)",
-    period: "10/2025 – 01/2026",
-    description: "Built and evaluated predictive machine learning models across classification and regression domains using Python, Pandas, and Scikit-learn.",
-    responsibilities: [
-      "Built and evaluated ML models across three domains — earthquake prediction, salary prediction, and heart-disease classification — using Python, Pandas, and Scikit-learn.",
-      "Performed data preprocessing, feature engineering, and model evaluation to improve accuracy and performance across datasets.",
-      "Implemented predictive analytics solutions using supervised learning to solve real-world classification and regression problems."
+      "Developed an automated tender downloading and data-collection pipeline using Python and Selenium to streamline tender document processing and reduce repetitive manual work.",
+      "Built a CAPTCHA OCR solution using Python and deep learning for automated CAPTCHA recognition within secured tender-portal workflows.",
+      "Designed an LLM-powered eligibility-checking system using FastAPI to analyze tender documents, extract eligibility requirements, and generate structured decision-support results."
     ]
   }
 ];

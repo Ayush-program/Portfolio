@@ -54,7 +54,12 @@ export async function sendChatMessage(message: string): Promise<ChatResponsePayl
     };
   } else if (q.includes("eligibility") || q.includes("tender checker")) {
     return {
-      answer: `**AI Tender Eligibility Checker** (deployed at Tender Solution LLP):\n\n• **Features**: Analyzes tender PDFs using LLMs & FastAPI, extracts eligibility criteria, and outputs evidence-based decisions.\n• **GitHub**: [${github}/Check-Eligibility-UsingLLM](${github}/Check-Eligibility-UsingLLM)`,
+      answer: `**AI Tender Eligibility Checker** (built at SparklySense pvt):\n\n• **Features**: Analyzes tender PDFs using LLMs & FastAPI, extracts eligibility criteria, and outputs evidence-based decisions.\n• **GitHub**: [${github}/Check-Eligibility-UsingLLM](${github}/Check-Eligibility-UsingLLM)`,
+      sources: ["Ayush Resume Knowledge Base"]
+    };
+  } else if (q.includes("lead gen") || q.includes("lead generation")) {
+    return {
+      answer: `**AI Lead Generation Agent**:\n\n• **Features**: Identifies potential businesses based on city, product/service category, and business requirements, automates research and lead extraction (company name, contact details, category, address), and delivers validated, structured leads.`,
       sources: ["Ayush Resume Knowledge Base"]
     };
   } else if (q.includes("tender chat") || q.includes("groq") || q.includes("chatbot")) {
@@ -82,10 +87,15 @@ export async function sendChatMessage(message: string): Promise<ChatResponsePayl
       answer: `Contact Ayush Gaudani:\n• **Email**: gaudaniayush019@gmail.com\n• **Phone / WhatsApp**: +91 9510451829\n• **GitHub**: https://github.com/Ayush-program\n• **LinkedIn**: https://linkedin.com/in/ayush-ai-engineer`,
       sources: ["Ayush Resume Knowledge Base"]
     };
+  } else if (q.includes("experience") || q.includes("sparkly") || q.includes("company") || q.includes("work") || q.includes("job")) {
+    return {
+      answer: `Ayush Gaudani's Work Experience:\n• **AI/ML Engineer** at **SparklySense pvt**, Ahmedabad (01/2026 – 12/2026)\n  - Developed an automated tender downloading and data-collection pipeline using Python and Selenium.\n  - Built a CAPTCHA OCR solution using Python and deep learning for secured tender-portal workflows.\n  - Designed an LLM-powered eligibility-checking system using FastAPI for structured decision support.`,
+      sources: ["Ayush Resume Knowledge Base"]
+    };
   }
 
   return {
-    answer: `Ayush Gaudani is an **AI/ML Engineer** building production LLM systems, RAG pipelines (Meeting Assistant Meeto, Tender Chat), eligibility checkers, and CAPTCHA OCR models. Ask about his GitHub projects, skills, education (MCA Jain University), or experience at Tender Solution LLP!`,
+    answer: `Ayush Gaudani is an **AI/ML Engineer** building production-oriented LLM systems, RAG pipelines (Meeting Assistant Meeto, Tender Chat), AI Lead Generation Agent, eligibility checkers, and CNN CAPTCHA OCR models. Ask about his GitHub projects, skills, education (MCA Jain University), or experience at SparklySense pvt!`,
     sources: ["Ayush Resume Knowledge Base"]
   };
 }

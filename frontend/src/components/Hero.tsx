@@ -172,7 +172,7 @@ export const Hero: React.FC = () => {
                     </p>
                     <div className="pt-1.5 border-t border-slate-800 flex items-center justify-between text-[10px] font-mono text-slate-400">
                       <span>Stack: Python, LLM, FastAPI, RAG</span>
-                      <span className="text-cyan-400">Deployed @ Tender Solution LLP</span>
+                      <span className="text-cyan-400">Deployed @ SparklySense pvt</span>
                     </div>
                   </div>
                 )}

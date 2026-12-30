@@ -134,10 +134,18 @@ class PortfolioRAG:
         elif any(w in q for w in ["tender eligibility", "eligibility checker", "tender checker"]):
             p = self.get_project_by_slug("tender-eligibility-checker")
             return (
-                f"**{p.get('title')}** is deployed at Tender Solution LLP!\n\n"
+                f"**{p.get('title')}** is built by Ayush Gaudani at SparklySense pvt!\n\n"
                 f"• **Description**: {p.get('description')}\n"
                 f"• **Technologies**: {', '.join(p.get('technologies', []))}\n"
                 f"• **GitHub Repo**: [{p.get('githubUrl')}]({p.get('githubUrl')})\n"
+                f"• **Architecture**: {p.get('architecture')}"
+            )
+        elif any(w in q for w in ["lead gen", "lead generation"]):
+            p = self.get_project_by_slug("ai-lead-generation-agent")
+            return (
+                f"**{p.get('title')}** is an AI automation project built by Ayush Gaudani.\n\n"
+                f"• **Description**: {p.get('description')}\n"
+                f"• **Technologies**: {', '.join(p.get('technologies', []))}\n"
                 f"• **Architecture**: {p.get('architecture')}"
             )
         elif any(w in q for w in ["tender chat", "groq", "sqlite", "lead"]):
@@ -166,19 +174,20 @@ class PortfolioRAG:
             skills = self.get_skills()
             return (
                 f"Ayush Gaudani's technical stack:\n"
-                f"• **LLM & GenAI**: {', '.join(skills.get('llm_genai', []))}\n"
-                f"• **Languages & Frameworks**: {', '.join(skills.get('languages_frameworks', []))}\n"
-                f"• **ML & Deep Learning**: {', '.join(skills.get('ml_deeplearning', []))}\n"
-                f"• **Data & DBs**: {', '.join(skills.get('data_tools', []))}"
+                f"• **Programming & Backend**: {', '.join(skills.get('programming_backend', []))}\n"
+                f"• **LLM / GenAI**: {', '.join(skills.get('llm_genai', []))}\n"
+                f"• **ML / Deep Learning**: {', '.join(skills.get('ml_deeplearning', []))}\n"
+                f"• **Data / Database**: {', '.join(skills.get('data_database', []))}\n"
+                f"• **Automation & Tools**: {', '.join(skills.get('automation_tools', []))}"
             )
-        elif any(w in q for w in ["experience", "intern", "company", "work", "job", "tender solution"]):
+        elif any(w in q for w in ["experience", "intern", "company", "work", "job", "sparkly", "sparklysense"]):
             exp = self.get_experience()
             lines = [f"• **{e['role']}** at **{e['company']}** ({e['period']} | {e['location']}): {e['description']}" for e in exp]
             return "Ayush Gaudani's work experience:\n" + "\n".join(lines)
 
         return (
             f"Ayush Gaudani is an **{prof.get('title')}** specializing in building production-ready AI Agents, RAG pipelines, "
-            f"Document Intelligence, Computer Vision, and FastAPI backends. Ask about his GitHub projects (e.g. Eligibility Checker, Tender Chat, Meeting Assistant Meeto), skills, education (MCA Jain University), or work at Tender Solution LLP!"
+            f"Document Intelligence, Computer Vision, and FastAPI backends. Ask about his GitHub projects (e.g. Eligibility Checker, Tender Chat, Meeting Assistant Meeto, AI Lead Generation Agent), skills, education (MCA Jain University), or work at SparklySense pvt!"
         )
 
 rag_engine = PortfolioRAG()
